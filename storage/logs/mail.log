@@ -1,0 +1,562 @@
+[2026-01-19T22:11:13+07:00] [SMTP] sent via PHPMailer | To:silbigaul@gmail.com | Subject:Verifikasi Email Akun Pramuka
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Informasi Akun Pramuka</title>
+</head>
+<body style="font-family: Arial, Helvetica, sans-serif;">
+    <h2>Halo, adi luis</h2>
+    <p>Terima kasih sudah menggunakan platform Pramuka Digital.</p>
+    <p>Silakan gunakan tautan berikut untuk menyelesaikan proses:</p>
+    <p><a href="https://1toko.my.id/verification-email/?kode=MTM2fGEyODQ2YmU2MjJmODc4NDk1NjNiZDQyZTMyMDkyYWJk" target="_blank">https://1toko.my.id/verification-email/?kode=MTM2fGEyODQ2YmU2MjJmODc4NDk1NjNiZDQyZTMyMDkyYWJk</a></p>
+    <p>Atau gunakan token berikut bila diminta di aplikasi:</p>
+    <pre style="background:#f4f4f4;padding:12px;display:inline-block;">MTM2fGEyODQ2YmU2MjJmODc4NDk1NjNiZDQyZTMyMDkyYWJk</pre>
+    <p>Email ini dikirim oleh sistem menggunakan alamat gerakin@1toko.my.id.</p>
+    <p>Salam hangat,<br>Kwarda - Sistem Pramuka</p>
+</body>
+</html>
+
+
+[2026-01-19T22:14:45+07:00] [SMTP] sent via PHPMailer | To:komunitasanakmama@gmail.com | Subject:Verifikasi Email Akun Pramuka
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Informasi Akun Pramuka</title>
+</head>
+<body style="font-family: Arial, Helvetica, sans-serif;">
+    <h2>Halo, Pengguna Umum Demo</h2>
+    <p>Terima kasih sudah menggunakan platform Pramuka Digital.</p>
+    <p>Silakan gunakan tautan berikut untuk menyelesaikan proses:</p>
+    <p><a href="https://1toko.my.id/verification-email/?kode=MTM3fDUwODljMGNkNmVmZGFiOGU1OTUzZTQ0YzY4YzBhNGFl" target="_blank">https://1toko.my.id/verification-email/?kode=MTM3fDUwODljMGNkNmVmZGFiOGU1OTUzZTQ0YzY4YzBhNGFl</a></p>
+    <p>Atau gunakan token berikut bila diminta di aplikasi:</p>
+    <pre style="background:#f4f4f4;padding:12px;display:inline-block;">MTM3fDUwODljMGNkNmVmZGFiOGU1OTUzZTQ0YzY4YzBhNGFl</pre>
+    <p>Email ini dikirim oleh sistem menggunakan alamat gerakin@1toko.my.id.</p>
+    <p>Salam hangat,<br>Kwarda - Sistem Pramuka</p>
+</body>
+</html>
+
+
+[2026-01-20T08:03:16+07:00] [SMTP] sent via PHPMailer | To:coachrachman@gmail.com | Subject:Verifikasi Email Akun Pramuka
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Informasi Akun Pramuka</title>
+</head>
+<body style="font-family: Arial, Helvetica, sans-serif;">
+    <h2>Halo, Kang Rachman</h2>
+    <p>Terima kasih sudah menggunakan platform Pramuka Digital.</p>
+    <p>Silakan gunakan tautan berikut untuk menyelesaikan proses:</p>
+    <p><a href="https://1toko.my.id/verification-email/?kode=MTM4fDhhMzg5NGU3ODdmNzhhNmNhYWMwZDMzMjFkYTA3OTU5" target="_blank">https://1toko.my.id/verification-email/?kode=MTM4fDhhMzg5NGU3ODdmNzhhNmNhYWMwZDMzMjFkYTA3OTU5</a></p>
+    <p>Atau gunakan token berikut bila diminta di aplikasi:</p>
+    <pre style="background:#f4f4f4;padding:12px;display:inline-block;">MTM4fDhhMzg5NGU3ODdmNzhhNmNhYWMwZDMzMjFkYTA3OTU5</pre>
+    <p>Email ini dikirim oleh sistem menggunakan alamat gerakin@1toko.my.id.</p>
+    <p>Salam hangat,<br>Kwarda - Sistem Pramuka</p>
+</body>
+</html>
+
+
+[2026-01-20T08:22:12+07:00] [SMTP] sent via PHPMailer | To:coachrachman@gmail.com | Subject:Status pesanan ORD-66CAD6-20260120080951 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-66CAD6-20260120080951</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Dalam Antrian</strong></p>
+  <p>Status pembayaran: <strong>Belum Terbayar</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-01-20T08:22:15+07:00] [SMTP] sent via PHPMailer | To:coachrachman@gmail.com | Subject:Status pesanan ORD-66CAD6-20260120080951 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-66CAD6-20260120080951</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Dalam Antrian</strong></p>
+  <p>Status pembayaran: <strong>Terbayar</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-01-20T08:22:18+07:00] [SMTP] sent via PHPMailer | To:coachrachman@gmail.com | Subject:Status pesanan ORD-66CAD6-20260120080951 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-66CAD6-20260120080951</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Pengiriman ke Alamat Anggota</strong></p>
+  <p>Status pembayaran: <strong>Terbayar</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-01-29T09:28:42+07:00] [SMTP] sent via PHPMailer | To:aldikayam@yahoo.co.id | Subject:Verifikasi Email Akun Pramuka
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Informasi Akun Pramuka</title>
+</head>
+<body style="font-family: Arial, Helvetica, sans-serif;">
+    <h2>Halo, Aldi</h2>
+    <p>Terima kasih sudah menggunakan platform Pramuka Digital.</p>
+    <p>Silakan gunakan tautan berikut untuk menyelesaikan proses:</p>
+    <p><a href="https://gerakin.id/verification-email/?kode=MTM5fDZjNzg3ZWEzYTJhOTU4YmI2OTFkNzc0OTIyMDJiNTRm" target="_blank">https://gerakin.id/verification-email/?kode=MTM5fDZjNzg3ZWEzYTJhOTU4YmI2OTFkNzc0OTIyMDJiNTRm</a></p>
+    <p>Atau gunakan token berikut bila diminta di aplikasi:</p>
+    <pre style="background:#f4f4f4;padding:12px;display:inline-block;">MTM5fDZjNzg3ZWEzYTJhOTU4YmI2OTFkNzc0OTIyMDJiNTRm</pre>
+    <p>Email ini dikirim oleh sistem menggunakan alamat gerakin@1toko.my.id.</p>
+    <p>Salam hangat,<br>Kwarda - Sistem Pramuka</p>
+</body>
+</html>
+
+
+[2026-01-29T16:37:38+07:00] [SMTP] sent via PHPMailer | To:umum@getnada.com | Subject:Verifikasi Email Akun Pramuka
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Informasi Akun Pramuka</title>
+</head>
+<body style="font-family: Arial, Helvetica, sans-serif;">
+    <h2>Halo, Pengguna Umum Demo</h2>
+    <p>Terima kasih sudah menggunakan platform Pramuka Digital.</p>
+    <p>Silakan gunakan tautan berikut untuk menyelesaikan proses:</p>
+    <p><a href="https://gerakin.id/verification-email/?kode=MTQwfGNiMGJhZjIxOGVkNDRlNTVlODk0ZTY5N2YwN2MyN2Iw" target="_blank">https://gerakin.id/verification-email/?kode=MTQwfGNiMGJhZjIxOGVkNDRlNTVlODk0ZTY5N2YwN2MyN2Iw</a></p>
+    <p>Atau gunakan token berikut bila diminta di aplikasi:</p>
+    <pre style="background:#f4f4f4;padding:12px;display:inline-block;">MTQwfGNiMGJhZjIxOGVkNDRlNTVlODk0ZTY5N2YwN2MyN2Iw</pre>
+    <p>Email ini dikirim oleh sistem menggunakan alamat gerakin@1toko.my.id.</p>
+    <p>Salam hangat,<br>Kwarda - Sistem Pramuka</p>
+</body>
+</html>
+
+
+[2026-01-29T16:39:41+07:00] [SMTP] sent via PHPMailer | To:sukmacpm@gmail.com | Subject:Verifikasi Email Akun Pramuka
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Informasi Akun Pramuka</title>
+</head>
+<body style="font-family: Arial, Helvetica, sans-serif;">
+    <h2>Halo, Pengguna Umum Demo</h2>
+    <p>Terima kasih sudah menggunakan platform Pramuka Digital.</p>
+    <p>Silakan gunakan tautan berikut untuk menyelesaikan proses:</p>
+    <p><a href="https://gerakin.id/verification-email/?kode=MTQxfDMyMGNhY2FiOTI2MWZiOGYyMDAyMGM2ZDUzZDA3YTNj" target="_blank">https://gerakin.id/verification-email/?kode=MTQxfDMyMGNhY2FiOTI2MWZiOGYyMDAyMGM2ZDUzZDA3YTNj</a></p>
+    <p>Atau gunakan token berikut bila diminta di aplikasi:</p>
+    <pre style="background:#f4f4f4;padding:12px;display:inline-block;">MTQxfDMyMGNhY2FiOTI2MWZiOGYyMDAyMGM2ZDUzZDA3YTNj</pre>
+    <p>Email ini dikirim oleh sistem menggunakan alamat gerakin@1toko.my.id.</p>
+    <p>Salam hangat,<br>Kwarda - Sistem Pramuka</p>
+</body>
+</html>
+
+
+[2026-02-10T13:35:27+07:00] [SMTP] sent via PHPMailer | To:aldoditputra@contoh.com | Subject:Verifikasi Email Akun Pramuka
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Informasi Akun Pramuka</title>
+</head>
+<body style="font-family: Arial, Helvetica, sans-serif;">
+    <h2>Halo, Aldo</h2>
+    <p>Terima kasih sudah menggunakan platform Pramuka Digital.</p>
+    <p>Silakan gunakan tautan berikut untuk menyelesaikan proses:</p>
+    <p><a href="https://gerakin.id/verification-email/?kode=MTQyfDZiMjQzZGIxYjA3NjZlMTliMGU0YzIyODk0YjU1MmRl" target="_blank">https://gerakin.id/verification-email/?kode=MTQyfDZiMjQzZGIxYjA3NjZlMTliMGU0YzIyODk0YjU1MmRl</a></p>
+    <p>Atau gunakan token berikut bila diminta di aplikasi:</p>
+    <pre style="background:#f4f4f4;padding:12px;display:inline-block;">MTQyfDZiMjQzZGIxYjA3NjZlMTliMGU0YzIyODk0YjU1MmRl</pre>
+    <p>Email ini dikirim oleh sistem menggunakan alamat gerakin@1toko.my.id.</p>
+    <p>Salam hangat,<br>Kwarda - Sistem Pramuka</p>
+</body>
+</html>
+
+
+[2026-02-10T13:35:47+07:00] [SMTP] sent via PHPMailer | To:aldoditputra@contoh.com | Subject:Verifikasi Email Akun Pramuka
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Informasi Akun Pramuka</title>
+</head>
+<body style="font-family: Arial, Helvetica, sans-serif;">
+    <h2>Halo, Aldo</h2>
+    <p>Terima kasih sudah menggunakan platform Pramuka Digital.</p>
+    <p>Silakan gunakan tautan berikut untuk menyelesaikan proses:</p>
+    <p><a href="https://gerakin.id/verification-email/?kode=MTQyfGU5YjI4Y2Q4MWVjZDgzNjE2M2M3YjM5ZjgwODc2MDA5" target="_blank">https://gerakin.id/verification-email/?kode=MTQyfGU5YjI4Y2Q4MWVjZDgzNjE2M2M3YjM5ZjgwODc2MDA5</a></p>
+    <p>Atau gunakan token berikut bila diminta di aplikasi:</p>
+    <pre style="background:#f4f4f4;padding:12px;display:inline-block;">MTQyfGU5YjI4Y2Q4MWVjZDgzNjE2M2M3YjM5ZjgwODc2MDA5</pre>
+    <p>Email ini dikirim oleh sistem menggunakan alamat gerakin@1toko.my.id.</p>
+    <p>Salam hangat,<br>Kwarda - Sistem Pramuka</p>
+</body>
+</html>
+
+
+[2026-02-10T13:37:22+07:00] [SMTP] sent via PHPMailer | To:aldoditputra@gmail.com | Subject:Verifikasi Email Akun Pramuka
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Informasi Akun Pramuka</title>
+</head>
+<body style="font-family: Arial, Helvetica, sans-serif;">
+    <h2>Halo, Anggota Pramuka Demo</h2>
+    <p>Terima kasih sudah menggunakan platform Pramuka Digital.</p>
+    <p>Silakan gunakan tautan berikut untuk menyelesaikan proses:</p>
+    <p><a href="https://gerakin.id/verification-email/?kode=MTQzfDA4NWY5MTM3M2QyYWE4MDk0ZWY1MzczNDIxMTVjNWYw" target="_blank">https://gerakin.id/verification-email/?kode=MTQzfDA4NWY5MTM3M2QyYWE4MDk0ZWY1MzczNDIxMTVjNWYw</a></p>
+    <p>Atau gunakan token berikut bila diminta di aplikasi:</p>
+    <pre style="background:#f4f4f4;padding:12px;display:inline-block;">MTQzfDA4NWY5MTM3M2QyYWE4MDk0ZWY1MzczNDIxMTVjNWYw</pre>
+    <p>Email ini dikirim oleh sistem menggunakan alamat gerakin@1toko.my.id.</p>
+    <p>Salam hangat,<br>Kwarda - Sistem Pramuka</p>
+</body>
+</html>
+
+
+[2026-02-11T09:35:03+07:00] [SMTP] failed: SMTP Error: The following recipients failed: anggota1@example.com: The mail server could not deliver mail to anggota1@example.com.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+ | To:anggota1@example.com | Subject:Reset Password Akun Pramuka
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Informasi Akun Pramuka</title>
+</head>
+<body style="font-family: Arial, Helvetica, sans-serif;">
+    <h2>Halo, Bogang</h2>
+    <p>Terima kasih sudah menggunakan platform Pramuka Digital.</p>
+    <p>Silakan gunakan tautan berikut untuk menyelesaikan proses:</p>
+    <p><a href="https://gerakin.id/reset-password/?token=NHxmOWNhYzkzNGMzNmM3ODRkYzgxOTcxZTU3YTQ0ZDdjOQ%3D%3D" target="_blank">https://gerakin.id/reset-password/?token=NHxmOWNhYzkzNGMzNmM3ODRkYzgxOTcxZTU3YTQ0ZDdjOQ%3D%3D</a></p>
+    <p>Atau gunakan token berikut bila diminta di aplikasi:</p>
+    <pre style="background:#f4f4f4;padding:12px;display:inline-block;">NHxmOWNhYzkzNGMzNmM3ODRkYzgxOTcxZTU3YTQ0ZDdjOQ==</pre>
+    <p>Email ini dikirim oleh sistem menggunakan alamat gerakin@1toko.my.id.</p>
+    <p>Salam hangat,<br>Kwarda - Sistem Pramuka</p>
+</body>
+</html>
+
+
+[2026-02-11T09:35:03+07:00] [MAIL] smtp fallback after exception (failed) | To:anggota1@example.com | Subject:Reset Password Akun Pramuka
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Informasi Akun Pramuka</title>
+</head>
+<body style="font-family: Arial, Helvetica, sans-serif;">
+    <h2>Halo, Bogang</h2>
+    <p>Terima kasih sudah menggunakan platform Pramuka Digital.</p>
+    <p>Silakan gunakan tautan berikut untuk menyelesaikan proses:</p>
+    <p><a href="https://gerakin.id/reset-password/?token=NHxmOWNhYzkzNGMzNmM3ODRkYzgxOTcxZTU3YTQ0ZDdjOQ%3D%3D" target="_blank">https://gerakin.id/reset-password/?token=NHxmOWNhYzkzNGMzNmM3ODRkYzgxOTcxZTU3YTQ0ZDdjOQ%3D%3D</a></p>
+    <p>Atau gunakan token berikut bila diminta di aplikasi:</p>
+    <pre style="background:#f4f4f4;padding:12px;display:inline-block;">NHxmOWNhYzkzNGMzNmM3ODRkYzgxOTcxZTU3YTQ0ZDdjOQ==</pre>
+    <p>Email ini dikirim oleh sistem menggunakan alamat gerakin@1toko.my.id.</p>
+    <p>Salam hangat,<br>Kwarda - Sistem Pramuka</p>
+</body>
+</html>
+
+
+[2026-02-11T09:39:51+07:00] [SMTP] failed: SMTP Error: The following recipients failed: anggota1@example.com: The mail server could not deliver mail to anggota1@example.com.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+ | To:anggota1@example.com | Subject:Status pesanan ORD-739A33-20260211091306 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-739A33-20260211091306</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Menunggu Konfirmasi KGA</strong></p>
+  <p>Status pembayaran: <strong>Belum Terbayar</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-11T09:39:51+07:00] [MAIL] smtp fallback after exception (failed) | To:anggota1@example.com | Subject:Status pesanan ORD-739A33-20260211091306 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-739A33-20260211091306</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Menunggu Konfirmasi KGA</strong></p>
+  <p>Status pembayaran: <strong>Belum Terbayar</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-11T09:39:55+07:00] [SMTP] failed: SMTP Error: The following recipients failed: anggota1@example.com: The mail server could not deliver mail to anggota1@example.com.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+ | To:anggota1@example.com | Subject:Status pesanan ORD-739A33-20260211091306 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-739A33-20260211091306</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Menunggu Konfirmasi KGA</strong></p>
+  <p>Status pembayaran: <strong>Pembayaran Anggota Selesai</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-11T09:39:55+07:00] [MAIL] smtp fallback after exception (failed) | To:anggota1@example.com | Subject:Status pesanan ORD-739A33-20260211091306 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-739A33-20260211091306</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Menunggu Konfirmasi KGA</strong></p>
+  <p>Status pembayaran: <strong>Pembayaran Anggota Selesai</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-15T22:31:21+07:00] [SMTP] sent via PHPMailer | To:frnspn03@gmail.com | Subject:Status pesanan ORD-AF7E11-20260114144609 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-AF7E11-20260114144609</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Dalam Antrian</strong></p>
+  <p>Status pembayaran: <strong>Belum Terbayar</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-15T22:48:54+07:00] [SMTP] failed: SMTP Error: The following recipients failed: anggota1@example.com: The mail server could not deliver mail to anggota1@example.com.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+ | To:anggota1@example.com | Subject:Status pesanan ORD-739A33-20260211091306 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-739A33-20260211091306</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Dalam Antrian</strong></p>
+  <p>Status pembayaran: <strong>Pembayaran Anggota Selesai</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-15T22:48:54+07:00] [MAIL] smtp fallback after exception (failed) | To:anggota1@example.com | Subject:Status pesanan ORD-739A33-20260211091306 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-739A33-20260211091306</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Dalam Antrian</strong></p>
+  <p>Status pembayaran: <strong>Pembayaran Anggota Selesai</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-17T15:49:46+07:00] [SMTP] sent via PHPMailer | To:bambangilyanto@gmail.com | Subject:Verifikasi Email Akun Pramuka
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Informasi Akun Pramuka</title>
+</head>
+<body style="font-family: Arial, Helvetica, sans-serif;">
+    <h2>Halo, BAMBANG</h2>
+    <p>Terima kasih sudah menggunakan platform Pramuka Digital.</p>
+    <p>Silakan gunakan tautan berikut untuk menyelesaikan proses:</p>
+    <p><a href="https://gerakin.id/verification-email/?kode=MTQ0fDM3NGMyYWNhNDhkMGQyYWRlZDcxNjQwNjQ2OTM0MTdm" target="_blank">https://gerakin.id/verification-email/?kode=MTQ0fDM3NGMyYWNhNDhkMGQyYWRlZDcxNjQwNjQ2OTM0MTdm</a></p>
+    <p>Atau gunakan token berikut bila diminta di aplikasi:</p>
+    <pre style="background:#f4f4f4;padding:12px;display:inline-block;">MTQ0fDM3NGMyYWNhNDhkMGQyYWRlZDcxNjQwNjQ2OTM0MTdm</pre>
+    <p>Email ini dikirim oleh sistem menggunakan alamat gerakin@1toko.my.id.</p>
+    <p>Salam hangat,<br>Kwarda - Sistem Pramuka</p>
+</body>
+</html>
+
+
+[2026-02-17T16:38:08+07:00] [SMTP] failed: SMTP Error: The following recipients failed: anggota1@example.com: The mail server could not deliver mail to anggota1@example.com.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+ | To:anggota1@example.com | Subject:Status pesanan ORD-556F4A-20260217161535 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-556F4A-20260217161535</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Menunggu Konfirmasi Kwarda</strong></p>
+  <p>Status pembayaran: <strong>Pembayaran Anggota Selesai</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-17T16:38:08+07:00] [MAIL] smtp fallback after exception (failed) | To:anggota1@example.com | Subject:Status pesanan ORD-556F4A-20260217161535 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-556F4A-20260217161535</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Menunggu Konfirmasi Kwarda</strong></p>
+  <p>Status pembayaran: <strong>Pembayaran Anggota Selesai</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-17T16:41:32+07:00] [SMTP] failed: SMTP Error: The following recipients failed: anggota1@example.com: The mail server could not deliver mail to anggota1@example.com.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+ | To:anggota1@example.com | Subject:Status pesanan ORD-556F4A-20260217161535 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-556F4A-20260217161535</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Menunggu Konfirmasi KGA</strong></p>
+  <p>Status pembayaran: <strong>Pembayaran Anggota Selesai</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-17T16:41:32+07:00] [MAIL] smtp fallback after exception (failed) | To:anggota1@example.com | Subject:Status pesanan ORD-556F4A-20260217161535 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-556F4A-20260217161535</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Menunggu Konfirmasi KGA</strong></p>
+  <p>Status pembayaran: <strong>Pembayaran Anggota Selesai</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-17T16:44:10+07:00] [SMTP] failed: SMTP Error: The following recipients failed: anggota1@example.com: The mail server could not deliver mail to anggota1@example.com.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+ | To:anggota1@example.com | Subject:Status pesanan ORD-CDDAA5-20260217155425 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-CDDAA5-20260217155425</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Menunggu Konfirmasi KGA</strong></p>
+  <p>Status pembayaran: <strong>Belum Terbayar</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-17T16:44:10+07:00] [MAIL] smtp fallback after exception (failed) | To:anggota1@example.com | Subject:Status pesanan ORD-CDDAA5-20260217155425 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-CDDAA5-20260217155425</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Menunggu Konfirmasi KGA</strong></p>
+  <p>Status pembayaran: <strong>Belum Terbayar</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-17T16:44:12+07:00] [SMTP] failed: SMTP Error: The following recipients failed: anggota1@example.com: The mail server could not deliver mail to anggota1@example.com.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+ | To:anggota1@example.com | Subject:Status pesanan ORD-CDDAA5-20260217155425 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-CDDAA5-20260217155425</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Menunggu Konfirmasi KGA</strong></p>
+  <p>Status pembayaran: <strong>Pembayaran Anggota Selesai</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-17T16:44:12+07:00] [MAIL] smtp fallback after exception (failed) | To:anggota1@example.com | Subject:Status pesanan ORD-CDDAA5-20260217155425 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-CDDAA5-20260217155425</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Menunggu Konfirmasi KGA</strong></p>
+  <p>Status pembayaran: <strong>Pembayaran Anggota Selesai</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-17T16:51:27+07:00] [SMTP] failed: SMTP Error: The following recipients failed: anggota1@example.com: The mail server could not deliver mail to anggota1@example.com.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+ | To:anggota1@example.com | Subject:Status pesanan ORD-556F4A-20260217161535 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-556F4A-20260217161535</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Dalam Antrian</strong></p>
+  <p>Status pembayaran: <strong>Pembayaran Anggota Selesai</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-17T16:51:27+07:00] [MAIL] smtp fallback after exception (failed) | To:anggota1@example.com | Subject:Status pesanan ORD-556F4A-20260217161535 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-556F4A-20260217161535</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Dalam Antrian</strong></p>
+  <p>Status pembayaran: <strong>Pembayaran Anggota Selesai</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-19T15:14:49+07:00] [SMTP] failed: SMTP Error: The following recipients failed: anggota1@example.com: The mail server could not deliver mail to anggota1@example.com.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+ | To:anggota1@example.com | Subject:Status pesanan ORD-C16717-20260219144428 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-C16717-20260219144428</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Menunggu Konfirmasi KGA</strong></p>
+  <p>Status pembayaran: <strong>Belum Terbayar</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-19T15:14:49+07:00] [MAIL] smtp fallback after exception (failed) | To:anggota1@example.com | Subject:Status pesanan ORD-C16717-20260219144428 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-C16717-20260219144428</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Menunggu Konfirmasi KGA</strong></p>
+  <p>Status pembayaran: <strong>Belum Terbayar</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-19T15:15:25+07:00] [SMTP] failed: SMTP Error: The following recipients failed: anggota1@example.com: The mail server could not deliver mail to anggota1@example.com.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+ | To:anggota1@example.com | Subject:Status pesanan ORD-C16717-20260219144428 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-C16717-20260219144428</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Dalam Antrian</strong></p>
+  <p>Status pembayaran: <strong>Belum Terbayar</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-19T15:15:25+07:00] [MAIL] smtp fallback after exception (failed) | To:anggota1@example.com | Subject:Status pesanan ORD-C16717-20260219144428 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-C16717-20260219144428</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Dalam Antrian</strong></p>
+  <p>Status pembayaran: <strong>Belum Terbayar</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-25T14:06:14+07:00] [SMTP] failed: SMTP Error: The following recipients failed: anggota1@example.com: The mail server could not deliver mail to anggota1@example.com.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+ | To:anggota1@example.com | Subject:Status pesanan ORD-97A3AE-20251204193204 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-97A3AE-20251204193204</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Pemesanan Selesai</strong></p>
+  <p>Status pembayaran: <strong>Pembayaran Anggota Selesai</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+
+[2026-02-25T14:06:14+07:00] [MAIL] smtp fallback after exception (failed) | To:anggota1@example.com | Subject:Status pesanan ORD-97A3AE-20251204193204 diperbarui
+<div style="font-family: sans-serif; color: #1f2933;">
+  <p>Yth. Anggota,</p>
+  <p>Status pesanan <strong>ORD-97A3AE-20251204193204</strong> telah diperbarui.</p>
+  <p>Status pesanan: <strong>Pemesanan Selesai</strong></p>
+  <p>Status pembayaran: <strong>Pembayaran Anggota Selesai</strong></p>
+      <p>Silakan cek detail transaksi melalui dashboard peserta untuk informasi lebih lanjut.</p>
+  <p>Terima kasih,<br/>Tim Pramuka</p>
+</div>
+
+

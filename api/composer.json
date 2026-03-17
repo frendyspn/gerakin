@@ -1,0 +1,28 @@
+{
+    "name": "pramuka/api",
+    "description": "API for Pramuka application",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "."
+        },
+        "files": [
+            "helpers.php"
+        ]
+    },
+    "authors": [
+        {
+            "name": "Developer",
+            "email": "developer@example.com"
+        }
+    ],
+    "require": {
+        "php": "^7.4",
+        "phpmailer/phpmailer": "^6.8"
+    },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    }
+}
